@@ -1,0 +1,44 @@
+
+——————————————
+inSmall1.txt
+——————————————
+
+Total number of paths: 8
+Longest path length: 4
+Number of long paths: 1
+
+
+——————————————
+inSmall2.txt
+——————————————
+
+Total number of paths: 16
+Longest path length: 8
+Number of long paths: 1
+
+——————————————
+inSmall3.txt
+——————————————
+
+Total number of paths: 36
+Longest path length: 8
+Number of long paths: 16
+
+——————————————
+inLarge30.txt
+——————————————
+
+Total number of paths: 470184984576
+Longest path length: 60
+Number of long paths: 1073741824
+
+
+——————————————
+inPath10k.txt
+——————————————
+
+Total number of paths: 1
+Longest path length: 9999
+Number of long paths: 1
+
+
